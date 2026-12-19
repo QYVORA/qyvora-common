@@ -22,7 +22,7 @@ Validates that each QYVORA framework meets the **capability requirements** defin
 | Tool | Purpose | What it validates |
 |------|---------|------------------|
 | **qyvora-conformance** (this tool) | Phase 1 capability compliance | Output formats, tiers, noise levels, help registry, legal files |
-| **qyvora-common/cmd/qyvora-conformance** | Phase 5 machine contract | Exit codes, TUI linkage, JSONL events, version output |
+| **qyvora-conformance** | Phase 5 machine contract | Exit codes, no framework TUI linkage (D1), JSONL events, version output |
 
 **Both are needed:**
 - This tool validates **PROMPT.md requirements** for Phase 1 (framework standardization)

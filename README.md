@@ -10,9 +10,10 @@
 the fourteen QYVORA security frameworks. The behavioral conformance runner now
 lives in the standalone [`qyvora-conformance`](../qyvora-conformance) module.
 
-It is one of four supporting repositories alongside `qyvora-tui` (shared
-terminal UI), `qyvora-script` (shared scripting engine) and `qyvora-dist`
-(distribution). **None of them is a security framework.**
+It is one of three active supporting repositories alongside `qyvora-script`
+(shared scripting engine) and `qyvora-dist` (distribution). **None of them is a
+security framework.** (`qyvora-tui-archive` is archived; per Decision D1,
+frameworks are one-shot CLIs and do not embed a TUI.)
 
 **Planned v0.3.0:** contract additions for agent tool descriptors, tool-call
 envelopes, and engagement/scope metadata so conformance can validate the same
